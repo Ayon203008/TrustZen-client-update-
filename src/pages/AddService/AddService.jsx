@@ -33,7 +33,7 @@ const AddService = () => {
   const [loading, setLoading] = useState(false);
   const [imageFile, setImageFile] = useState(null);
   const [imagePreview, setImagePreview] = useState("");
-  const API = "http://localhost:3000";
+  const API = "https://trustzen-server.vercel.app";
   const MySwal = withReactContent(Swal);
 
   // Auto-set email if user is logged in

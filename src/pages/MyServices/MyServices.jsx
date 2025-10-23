@@ -21,7 +21,7 @@ const MyServices = () => {
     tags: "",
   });
 
-  const API = "http://localhost:3000";
+  const API = "https://trustzen-server.vercel.app";
   const MySwal = withReactContent(Swal);
 
   // Fetch user services
